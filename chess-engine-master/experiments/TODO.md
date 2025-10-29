@@ -1,0 +1,4 @@
+- [x] Run extended self-play training (50 games)
+- [x] Build evaluation harness (learned vs handcrafted)
+- [x] Run comparison matches and log summary
+- [x] Document results in README or experiments log
